@@ -20,10 +20,10 @@
   "homepage": "https://github.com/naoki-00-ito/image-conversion-multi-browser#readme",
   "dependencies": {
     "dotenv": "^17.2.3",
-    "dotenv-cli": "^11.0.0",
+    "dotenv-cli": "^11.1.0",
     "fs": "^0.0.1-security",
     "path": "^0.12.7",
-    "sharp": "^0.34.5",
+    "sharp": "^0.35.6",
     "url": "^0.11.4",
     "vitest": "^4.0.15"
   }
